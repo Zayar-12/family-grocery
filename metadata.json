@@ -1,0 +1,6 @@
+{
+  "name": "Fika Artisan Bakery & Café",
+  "description": "Freshly baked sourdough bread, flaky pastries, and handcrafted coffee served daily in a warm neighborhood bakery café.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
